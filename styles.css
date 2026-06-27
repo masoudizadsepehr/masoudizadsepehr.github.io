@@ -287,24 +287,20 @@ a:focus-visible {
 }
 
 .hero-visual {
-  position: relative;
   min-height: 430px;
+  display: grid;
+  place-items: center;
   overflow: visible;
 }
 
 .portrait-ring {
-  position: absolute;
-  z-index: 4;
-  left: clamp(0px, 1.5vw, 20px);
-  top: 44%;
-  width: min(26vw, 238px);
+  width: min(72%, 430px);
   aspect-ratio: 1;
-  transform: translateY(-50%);
   border: 3px solid var(--burgundy);
   border-radius: 50%;
   background: white;
-  box-shadow: 0 24px 60px rgba(23, 32, 51, 0.12);
-  padding: 7px;
+  box-shadow: 0 28px 70px rgba(23, 32, 51, 0.14);
+  padding: 9px;
 }
 
 .portrait-ring img {
@@ -312,119 +308,6 @@ a:focus-visible {
   height: 100%;
   border-radius: 50%;
   object-fit: cover;
-}
-
-.system-map {
-  position: absolute;
-  z-index: 1;
-  top: 50%;
-  left: clamp(190px, 24vw, 248px);
-  right: 0;
-  width: auto;
-  margin: 0;
-  transform: translateY(-50%);
-}
-
-.rag-diagram {
-  width: 100%;
-  height: auto;
-  filter: drop-shadow(0 20px 40px rgba(23, 32, 51, 0.1));
-}
-
-.rag-diagram text {
-  dominant-baseline: middle;
-  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  letter-spacing: 0;
-  text-anchor: middle;
-}
-
-.rag-diagram marker path {
-  fill: var(--burgundy);
-}
-
-.diagram-frame {
-  fill: rgba(255, 255, 255, 0.92);
-  stroke: var(--line-strong);
-}
-
-.diagram-title {
-  fill: var(--burgundy);
-  font-size: 28px;
-  font-weight: 850;
-  text-anchor: start;
-}
-
-.diagram-kicker,
-.diagram-small {
-  fill: var(--muted);
-  font-size: 13px;
-  font-weight: 750;
-}
-
-.diagram-kicker {
-  text-anchor: start;
-}
-
-.diagram-node {
-  fill: white;
-  stroke: var(--line-strong);
-  stroke-width: 1.5;
-}
-
-.diagram-node.source {
-  fill: var(--burgundy-soft);
-  stroke: rgba(130, 17, 27, 0.28);
-}
-
-.diagram-node.process {
-  fill: var(--teal-soft);
-  stroke: rgba(14, 111, 120, 0.28);
-}
-
-.diagram-node.store {
-  fill: #fff7e8;
-  stroke: rgba(156, 101, 0, 0.28);
-}
-
-.diagram-node.answer {
-  fill: var(--burgundy);
-  stroke: var(--burgundy-deep);
-}
-
-.diagram-node.eval {
-  fill: #f7f9fa;
-  stroke: var(--line-strong);
-}
-
-.diagram-label {
-  fill: var(--ink);
-  font-size: 18px;
-  font-weight: 850;
-}
-
-.rag-diagram .answer-text {
-  fill: white;
-}
-
-.diagram-sources text {
-  fill: var(--burgundy);
-  font-size: 15px;
-  font-weight: 850;
-}
-
-.diagram-line {
-  fill: none;
-  stroke: var(--burgundy);
-  stroke-width: 2.4;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  marker-end: url(#arrowhead);
-}
-
-.diagram-line.dashed {
-  stroke: var(--teal);
-  stroke-dasharray: 7 8;
-  marker-end: none;
 }
 
 .section {
@@ -542,37 +425,12 @@ a:focus-visible {
   text-align: center;
 }
 
-.logo-badge span,
-.company-logo.logo-text {
-  font-size: 1.05rem;
-  font-weight: 900;
-  letter-spacing: 0;
-}
-
-.logo-badge small {
-  display: block;
-  font-size: 0.58rem;
-  font-weight: 850;
-  letter-spacing: 0;
-  text-transform: uppercase;
-}
-
 .logo-badge img,
 .company-logo img,
 .credential-logo img {
   max-width: 86%;
   max-height: 76%;
   object-fit: contain;
-}
-
-.logo-wise {
-  background: linear-gradient(180deg, var(--burgundy), var(--burgundy-deep));
-  color: white;
-}
-
-.logo-flysmart {
-  background: linear-gradient(180deg, var(--teal), #084b52);
-  color: white;
 }
 
 .logo-yazd {
@@ -582,33 +440,6 @@ a:focus-visible {
 .logo-yazd img {
   max-width: 58px;
   max-height: 58px;
-}
-
-.logo-football {
-  position: relative;
-  border-color: rgba(14, 111, 120, 0.34);
-  background:
-    linear-gradient(90deg, transparent 48%, rgba(14, 111, 120, 0.18) 49% 51%, transparent 52%),
-    linear-gradient(180deg, #f7fbf8, #e8f3ef);
-  color: var(--teal);
-}
-
-.logo-football::before,
-.logo-football::after {
-  content: "";
-  position: absolute;
-  left: 10px;
-  right: 10px;
-  height: 1px;
-  background: rgba(14, 111, 120, 0.2);
-}
-
-.logo-football::before {
-  top: 20px;
-}
-
-.logo-football::after {
-  bottom: 20px;
 }
 
 .project-card h3,
@@ -734,21 +565,6 @@ a:focus-visible {
 .company-logo.logo-image {
   border: 1px solid var(--line);
   padding: 8px 10px;
-}
-
-.company-logo.logo-text {
-  width: 48px;
-  border: 1px solid var(--line-strong);
-  color: white;
-  line-height: 1;
-}
-
-.logo-fawan {
-  background: linear-gradient(180deg, #1f6287, #0e3f61);
-}
-
-.logo-paliz {
-  background: linear-gradient(180deg, var(--teal), #084b52);
 }
 
 .skills-section {
@@ -953,22 +769,31 @@ a:focus-visible {
 
 .source-actions {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
   gap: 16px;
 }
 
 .source-actions .button {
   min-height: 56px;
   min-width: 0;
-  justify-content: flex-start;
+  display: grid;
+  grid-template-columns: 20px minmax(0, 1fr);
+  align-items: center;
+  justify-content: stretch;
   white-space: normal;
   text-align: left;
-  line-height: 1.2;
+  line-height: 1.12;
+  overflow-wrap: anywhere;
+  padding: 13px 16px;
   color: var(--ink);
   border-color: rgba(130, 17, 27, 0.35);
+  font-size: clamp(0.86rem, 1vw, 0.95rem);
+  letter-spacing: 0;
 }
 
 .source-actions .button svg {
+  width: 18px;
+  height: 18px;
   flex: 0 0 auto;
 }
 
@@ -1026,14 +851,7 @@ a:focus-visible {
   }
 
   .portrait-ring {
-    width: 230px;
-  }
-
-  .system-map {
-    left: 210px;
-    right: 0;
-    width: auto;
-    transform: translateY(-50%);
+    width: min(62%, 380px);
   }
 
   .project-grid {
@@ -1122,19 +940,12 @@ a:focus-visible {
 
   .hero-visual {
     order: -1;
-    min-height: 136px;
+    min-height: 190px;
   }
 
   .portrait-ring {
-    position: relative;
-    top: auto;
-    left: auto;
-    width: 132px;
-    transform: none;
-  }
-
-  .system-map {
-    display: none;
+    width: min(52vw, 176px);
+    padding: 5px;
   }
 
   .inline-head {
