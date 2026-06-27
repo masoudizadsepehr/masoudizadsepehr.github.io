@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sepehr Masoudizad | AI Scientist</title>
+    <meta
+      name="description"
+      content="Portfolio of Sepehr Masoudizad, an AI Scientist building grounded AI systems across RAG, LLMs, and computer vision."
+    >
+    <meta name="theme-color" content="#7b1018">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2382111b'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-family='Arial,sans-serif' font-size='24' font-weight='700' fill='white'%3ESM%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <svg class="icon-sprite" aria-hidden="true" focusable="false">
+      <symbol id="icon-arrow" viewBox="0 0 24 24">
+        <path d="M5 12h13m-5-5 5 5-5 5" />
+      </symbol>
+      <symbol id="icon-mail" viewBox="0 0 24 24">
+        <path d="M4.5 6.5h15v11h-15z" />
+        <path d="m5 7 7 6 7-6" />
+      </symbol>
+      <symbol id="icon-pin" viewBox="0 0 24 24">
+        <path d="M12 21s6-6.1 6-11a6 6 0 0 0-12 0c0 4.9 6 11 6 11z" />
+        <path d="M12 12.2a2.2 2.2 0 1 0 0-4.4 2.2 2.2 0 0 0 0 4.4z" />
+      </symbol>
+      <symbol id="icon-link" viewBox="0 0 24 24">
+        <path d="M10 13.5a4 4 0 0 0 5.7 0l2.2-2.2a4 4 0 0 0-5.7-5.7L11 6.8" />
+        <path d="M14 10.5a4 4 0 0 0-5.7 0l-2.2 2.2a4 4 0 1 0 5.7 5.7L13 17.2" />
+      </symbol>
+      <symbol id="icon-copy" viewBox="0 0 24 24">
+        <path d="M8 8h11v11H8z" />
+        <path d="M5 16H4V5h11v1" />
+      </symbol>
+      <symbol id="icon-code" viewBox="0 0 24 24">
+        <path d="m8 9-4 3 4 3" />
+        <path d="m16 9 4 3-4 3" />
+        <path d="m14 5-4 14" />
+      </symbol>
+      <symbol id="icon-github" viewBox="0 0 24 24">
+        <path d="M12 3.2a8.8 8.8 0 0 0-2.8 17.2c.4.1.6-.2.6-.4v-1.6c-2.4.5-2.9-1-2.9-1-.4-1-.9-1.2-.9-1.2-.8-.5.1-.5.1-.5.9.1 1.4.9 1.4.9.8 1.3 2 1 2.4.8.1-.6.3-1 .6-1.2-1.9-.2-3.9-1-3.9-4.3 0-.9.3-1.7.9-2.4-.1-.2-.4-1.1.1-2.3 0 0 .7-.2 2.4.9a8.2 8.2 0 0 1 4.4 0c1.6-1.1 2.4-.9 2.4-.9.5 1.2.2 2.1.1 2.3.6.7.9 1.5.9 2.4 0 3.3-2 4-3.9 4.3.3.3.6.8.6 1.6V20c0 .2.2.5.6.4A8.8 8.8 0 0 0 12 3.2z" />
+      </symbol>
+      <symbol id="icon-brain" viewBox="0 0 24 24">
+        <path d="M8 7.5a3 3 0 0 1 5.3-1.9A3.2 3.2 0 0 1 19 7.7v7a3.5 3.5 0 0 1-6.1 2.3A3.4 3.4 0 0 1 7 15.4a3.3 3.3 0 0 1 1-7.9z" />
+        <path d="M12.8 5.6v12" />
+        <path d="M8.4 10.3h3.1" />
+        <path d="M14 9.3h3.1" />
+        <path d="M8.2 14.1h3" />
+        <path d="M14 13.5h3.2" />
+      </symbol>
+      <symbol id="icon-chart" viewBox="0 0 24 24">
+        <path d="M5 19V5" />
+        <path d="M5 19h15" />
+        <path d="M8.5 16v-4" />
+        <path d="M12.5 16V8" />
+        <path d="M16.5 16v-6" />
+      </symbol>
+      <symbol id="icon-doc" viewBox="0 0 24 24">
+        <path d="M7 3.5h7l3 3v14H7z" />
+        <path d="M14 3.5v3h3" />
+        <path d="M9.5 11h5" />
+        <path d="M9.5 14h5" />
+      </symbol>
+      <symbol id="icon-database" viewBox="0 0 24 24">
+        <path d="M5 7c0-1.7 3.1-3 7-3s7 1.3 7 3-3.1 3-7 3-7-1.3-7-3z" />
+        <path d="M5 7v10c0 1.7 3.1 3 7 3s7-1.3 7-3V7" />
+        <path d="M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3" />
+      </symbol>
+    </svg>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" data-header>
+      <div class="shell header-shell">
+        <a class="brand" href="#home" aria-label="Sepehr Masoudizad home">
+          <span>Sepehr Masoudizad</span>
+          <small>AI Scientist</small>
+        </a>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="#work">Work</a>
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
+          <a href="#credentials">Credentials</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <a class="button button-primary header-action" href="mailto:masoudizadsepehr@gmail.com">
+          <svg aria-hidden="true"><use href="#icon-mail"></use></svg>
+          Contact
+        </a>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <div class="shell hero-grid">
+          <div class="hero-copy">
+            <h1 id="hero-title">Building grounded AI systems across RAG, LLMs, and computer vision.</h1>
+            <p>
+              I design and build practical AI solutions that turn complex data, documents, and visual signals
+              into reliable answers, automation, and intelligent decisions.
+            </p>
+            <div class="hero-actions" aria-label="Primary actions">
+              <a class="button button-primary" href="#projects">
+                View Projects
+                <svg aria-hidden="true"><use href="#icon-arrow"></use></svg>
+              </a>
+              <a class="button button-secondary" href="mailto:masoudizadsepehr@gmail.com">
+                Contact Me
+                <svg aria-hidden="true"><use href="#icon-mail"></use></svg>
+              </a>
+            </div>
+            <ul class="contact-strip" aria-label="Contact summary">
+              <li>
+                <svg aria-hidden="true"><use href="#icon-mail"></use></svg>
+                <a href="mailto:masoudizadsepehr@gmail.com">masoudizadsepehr@gmail.com</a>
+              </li>
+              <li>
+                <svg aria-hidden="true"><use href="#icon-pin"></use></svg>
+                <span>Yazd, Iran</span>
+              </li>
+              <li>
+                <svg aria-hidden="true"><use href="#icon-link"></use></svg>
+                <a href="https://linkedin.com/in/sepehr-masoudizad">linkedin.com/in/sepehr-masoudizad</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="hero-visual" aria-label="RAG system diagram and portrait">
+            <div class="portrait-ring">
+              <img src="data:image/webp;base64,UklGRrwjAABXRUJQVlA4ILAjAADQ2gCdASpAAUABPnk0lkakoyIhKlRtgJAPCWVu3Vx1y1B7uV7rzDeR/OgPd5URTbW70J+cuOVxccpt7cm3lN/1ehY/4jo7+TBVmym8p0xcyxesH3cusZ8cVtlFx6e4qEDmXclLAwmBhMDBe4R3/uid/9NTujhJC0YsFdntkUJPiqZpPiGjbkzTNFfhoKlcj8IbCTCCZ/Hda3cI1GAq/d1+MojrfxwJDQAWbDHVaL7CBQsS3vYZSXX0wT0ZwJ8NCuFmvqqD6fLMFNlNLJ29Wc5QmgDGjJecOKDM7rd0OL88nmP3U/npMaCsEALp/VeTHi+cGxPbKmBBhQhLm0960Ky9Ph0IsX4Wn/FG4wFQ6+Qc1OUZeXImbpDchGllRJNP9O6ZixiR11Vfimpb0xgQ3XjgDv4qbBS9JyLGj8VGLsCrjhSp2buMcKzAZ08EWnZeGLtr4pNVFAB9/cKyKc2Tpzmsl5qlz4EivXesFtHlAG61fcbDUEE2D9qPP2RKdsJcwkiWyhlgAPvYn4ax/P8ejXn7iOUIrzEWTgf0VWs9XwLrE4ul3HDxK+Lb5p0EWFzocr01cNhA7LodD9akCSbxx1qlRSvWpQM+q4YI5nNVmNM1d9qMnSamNVA+X1Hd4vdzO34a1g462z0cJzn1zX/5Eq0QHbnNp7NTRJD3PJsbRRxC0liaeCmSM6dmJihTR9LEpRekn1469ap4HyF5pNcfDqV5cuWdwrKcEKkjnoDvClYAihxoVdtK08e6RcF0QqJycfdo95XPduzXkO9VbhJZjshIv9P+6H70SfHQpwvIEJJiV9B1y5LAtlRQxx6kS+B9Q9S9qtasNcNTYzTEM4oGk5JWfgaTUsTB1SU0NZXiXEyW3FIe/SX7TZbd4gjAVOUjPvdomQxK2FonV73RAqFbCB2Um4QbggjLwnB8tvPolH4FbeFl08L6Bc8Z4/KKooNkeTIY/UmcGOKYz/WMM2EHRiwl2+MqNc25fD9bAzO5RN7uruXVuv5APdepwtfjXgCvjI27c0TOargPdJJ4j+BpztC5EoRhITV4eVAoT9U9pHqEQtx0JxUEiheAvJq+WerUhJOXgjfTbsOMWTnEwY25nKgPUYQuKtl8Bwr3EMnFkKsxtLvHOwzhWOu9JCCXiwzQL2dGpIXJ6FONNysjQWyv6j9auhbh82d2VYqIQ6qphO779lTSNJXPSGgCf6VPSaW3BSm9JvCoangBx1i0TUcl1Yewv9RF3f525fZAFWwbdguUnn4QJBFXdoYJmiQ0cZM/czczJNps2k2peN1ChtbL2RLkE9UlOlctjzqR+etaMCbeUXJNHTlLujtpd8kjypU+xUsa8iXFNphxyEwIGXNK7FCpy307AYqZSCqtj3sJJH3FJFQtjZ/pvDzKc3IN0ul0Ka4WOScPk4bsuYkc8FyU93soaQ8MN+jRs0/lAiepSjX0V2siTkuElskQauCWycPAuuO7sdPvWmjyxY8YTF7MbxsqRlUT7IQjLW/82m/U2XTdukZsXustC5rb4STqxUnsOSoS6FrbwxHRV9upO6pBJEVDVkjcWOAEUC/1qZX+MSHzsci2utyt/Al9UtBZYaHrm7S+tcGnGmehoaAiDpekKoJ12In8uar0f7f/y4fjLTVr77xXBQu2WPAekKw4EF8AQ8+0jY+abLbmMYjvHz2FlVTphXdNJhivrb1lIbMZhWBunHmXZBR5H1Bi4zkSiprk79HuyhBm0Xo7UZG1I2vFy6msQwmX5VxzZWt03uF1xvqC6ivlQBFaRATlo4PUi3T32etaUAMHvV3vd86JbpdtqGLgIA4FpFSLX+DPKJxyWql2kAR3DhotsOw1Vt0wrpedGI96zOYKAirdPkBRLFtBzQ2xSy2xhvNqwDfSmG0BHXXTg7vs8Vx5Z5A2HYslX4TGt0FHNg4ATG3sRRWT1X7T7tkjJMVTVDdRDWX6qXdjCFqO+vttBy/+8HlTm/+t8qGvqMpzSWI01ujiALa96QjezgpzWLSfg4v0HCiuTPxQfmo8s7/Eb6KH5mwiPftKetOWRs0H6DhAe1HTOjh9+7+BMCbyCG2AL9cVr2rMuQ+UKFG6U8kDALqBeGZBRWBSQvcgalYfiOP0uHamq2RP07VPaH7VXQQ9ZnJ/qAN4QAOhd6NATHIFfJti3qFnOChChHNn7KMi4Q+r1htQnDZM8C32AqKEq6zaRFu581qzrUIj7/SwMqM14G1Lbrbej7igwXl1SeiAr9lFr66pd6ega82G6P1RbJzORT5hhMDCXKY7VX5g5MsZG4S7voDYOenYr08+7W3f8XdT7uFXkp/riPuIexLxJJdeqiNepn/2mWfsowQAAP78SgAACbdFDqEuayqrKZp1L7Tr23/idgVDX0CkvBvU9HuE7iXEL8pRtgfWZxO/901E0KFeRwKaExo2geEyAAPT22gCylWWWgkFFzbp2C7R3T02HutH2CcbkNhNZqRutTCZaIaVuct/8humaNoAAAAAmfIs/rp4wp/DB0se3Ku6EUzQHzbHio6qnM8w5qZtLHhm3eVwoqdeBcZUuRrx4dhLXOuXNyyIwbPBXaNnvCEDSQKE0jX7OhNFtMMLu7oL92Kgs0rtMga6NE9y8jYB+NQA8hAjeHVIXjBHNHZXNSGxt4mUo0qobqBA0bBw5ZhKdX/YIcHGtF+fzzncph28JImzKKavjVwYgtc7tSz3+eBaJVD2n0BP1J/4XD2exVT4XIkM9WNheKAHDFSDrYyPDiudnC4pdw8r/VxkAjYBeiIGr9RC7bgqtOFCEM1c76xbq7oNL7oOLJ1N9JXT8WURr614PQm6NcLKG2GZ3Clun6SUCAAAY/nNz8UyJ+yL3ajWdUq8MUZcxUSc8zMUbpjNDyyU2cnL0eapdHFnks191mIuXUGOwvC6qO8DozBxZr4y+adRyeQu39p1uQjyAVXDoaZrRxCxDnE0Kf4EeE2EKF3q+RwhCtxXExbxc3s0N+dDUPTnxsEashZEf/AuYvgFm9zXps7aWing12cfvBx/e55jC9DCp0VNIHopsYkYgrRJNOtrmaoXnPmXjXhD6a2lWi2VUKUYUvS9W3KeHDn+S+rXw3Z3y5KuFMuDZN5WZq86r5KcjyfR2KbvxCvU4TdopIik3SJWfUCmEh61STACSAHcda5Uv+WzTkwrR17p4QWPvOtzb4YVrzsCirDEEJ2o2seaPmYTBxxOtImyYkfZkXgADhW6MtU03JyPpKc9JNUDOq4eyM68jAqnmm+rGFsUDYFLA5TVZytUrMdIL7KOJbgg5xUQwQp3V+dYVTUxSYeVWHmUhigTRwzae1u1mLT9+oSFtGUCoFs24RSkkekS2ol5G5VNAz3A10iZj44D3qKZryRsGISm2F04lud1OwLy6uj4NNhcfJs5ueNxTnfHpF+NgGj8X+TbuuGFw9UeSxgfIoJpCVAIXz4IRhuOsq1iNswRzPxqNltDRH61d2VSmspJ9CC+Ux4aCt/qYZVpRHNPseJTbuBpOg/615zTU8QU3AbxdkgijhNEUGKyTcOGaPyOJSxzbanwTTaNgdv2rIyCGehgr7TQjuHO/NlrFWReQItUQVrT0ih0eNgRnKJ1gQS2otkdbm10dhOogjrzdn0kXbur3g7UJVhc8KXD7f1k9S3lsMiUREn7WdPpdPgEqOthqv8EwckDt7ECQAneM3aEfIpX0uid5SG59IRZrWYebDiOMTVDvLC4zMVBWji3WUscG0hSuZ/PBll8L1qSk3DUs6I0VKtgt2gfDah3gSpKhu2Q1Fsc7XHOeIcpxBi2fyYVrMnS7RXe03/+6fYBgtmjtKH41kPzJtU9gyBiWlmR9ZnEQyvfExj7LfoP5uDYAWNxa68h72boji0zO0buXfSp3tycQnAOQuuKFwbuRCh5cy37x0jttrLUegteIRIkgN0/f+1bmDs5KXTyFFQ0QUzn6lu/NEOTHQWwccL6nuKVVV/62GHnjLl8HpUnAoCnp6RzX8ol4Ea8+8zt972f96Amw4lDeL6GHRAQH92fsG5tnEqSFU24ML3P0Fv2kEhzHv9zCS5HMIZv/tktREAXmDfDV3Jx5KhQqLYwfX2fvimOXhrXyQtDp27kL95eVz5u5X+Kk1rvF46MVnqNEEhl2k4mEgruOyr9E+bh3cir6oRevQr8rj3fQEwCT74fY2p6S0wENxLX5xFmQnNYlF2YCTsqUmnY9ro+r6Cda7gtMiNdZ3tA2z216kli1AycG8fofCh52QNRRBT4vUcFeIeZXrR9GjYwZ0y85udUrbvZQPKoQkScGV4uRNTKfX5ZWXDDe0fbL1nU2AwAWIvBLs3G3wIfnOdonc3taIvEbJhuqMAlY7y3AjD4wvvsHaXCTi9CS4C0zzI/a99zsN6ixj4JVeI6p1FSQg1IJT6kQB2r+UWcmIB+2TRmAGxSogsCeI8ItolhbPe+4w286gJkt0T5d05qcwPgkTWdaM6TK1tQgZgcoqDgBw5ABTOfqJn8ZADPnN+ah+90aLBwASMTH4PMvQbAGxWTLRprwck6wwTubh9DxbHj9T3PIMmnNSIaK3KupQ1UwL3s33fqdq1UwixnYNVwOYDZ1Y5hOU3NO4N7PnNezQbfbiTkc8ZWERcioAin1jwCMUyuy5DIwSOjbsZyLVKp54rLP4Tgs8U6GMhHC+Omrq7n1ldVV9y5UUzUnqXAvT7mEkla4pAGZoz3535/MNpYYjwrRDO3hpemTiOyLsJfxbIonAa3RaPw7Bfg38NIDP6/nK0t9AB/mnzSSOb194Jxr2ROT/ehBhRqTxUvO29l4ZuUQqe0EcNuLy36Z+pujk0cVahlRJ5K+rcfm1Za8aMpk+TAW10mLK3tIJTaS8SavbpCyXJjwe79N5rOlW2wq3+UPovTRkISp+ZakDlk1v7oiokAxKngXQh/sw8ztFWaSEK45Go+3EF9jJwqkp98lbQow6gEauDlQonIzvSCmkWQ3kJK8FyKp+o8sD5pMlsramWGCvh3Bflg7eVNk4mOgvaxGbih2TWBto/wbkNcktd+VOtlCEkyLPPpdjNMD/L0UlURpnnxR1fceqagJBtPlpzkKx4k2hGaOI8gStpGCtwLO4ocz6tZmIh7XyWJHmyiYDVfEW8nISpUP10oWYZcu9UWGNZl2qh/cZ/saeuVB8e/Tl60FG1AdVatUTKnxfqDlKEuI6e/dqK5UFf8FaOsNSaEBEn5igB12SEELkXiYSJSf39L3tCYIGN8hV+Sm41wkQGtHLB7Gb4R2mnDvyj2/uvVyoiXiAYKshPUUoDGLqA9oc5iKT/VKLch1wj5dix0xEXLPbFwXg+1/FJPCEINJJMHZHss21C/bZ0A7/5g7GH4teX0ywANhJinT7LgoKEKwak9g1kvCv+K25Gu+m/jT+WbU+3BRus+WF1iptAvMOED0B6vX0mpzsW+beLn2UtOhwiRhDQTOIyde7nS5zBgvjj/T7FQW39qcCvoXiyX+UVL9c01mptoDI19z87xECAwYOHDWk7CH/jatOyQs7xtuhEmzcEeDUJ9URYOf9DgCdFKttRTSblYaerq6BesI/1KejETaFuFF9icKxkKdxQ/LecV/Mk/W5fKsw3zE2sz/gpBzxEBEgG5TYz61n6xUevNQ0pTLLQtT3N9WgrXXzUVEhzab8l+K1kupDeFCNSwVtkI0Z0DXgD3EnKoNT9DGziyPScwAm1qyIWJFuqXxJoFWbdM5qzQhSCBGqFQjkwtvSbpGGuh9l8JRKvkVXkT6epElTM4bbm3bS0VXEW3RNZiW7ouDD3BZ3h5ZfUwm2B3sNqxEwsae3ild1vsOQFbR71cGGOxF0nA3qCeWWMO8mRwdfXuIXEScOeKhwpwXF3PwGHsu4Hy6s4pAnpzPsostjBY00Yh5JkF0wAT2WV6D5Tbxchf0n5DCoyFjIaw1nq/r8Dia5jjd3ALX1HgqF71ua5mlrKgFc5n2nqBRJw6wFL51dBhiQHTgm6/J7vhg++DFuYQ7fjy1Tcbox+2MNXit9RJpwEO6+lK+4diEcg2uKoebyByyMQWtsz4cdAnEphLqAC3vptWvM5OwqZlR9OznxDJ9KUin0cIgq7PfkqglT6VQZMA6HvEGsHgCS63Vp6VqDtTkyg77F8776mp6bOnxLmRZ4tivjxqjpLP1Bevorr7nLjfCsD3ZSE79uJJeyg/mESqakWf0trBQl2MAb7Z3f68DkP7r2qhLUczF4IXU0+XmJ8tSMJSVbvOeOKKvmenGSiak/qKuKxW+kr4YgeKXWBrpAZTAX/ugfNTC6g8IKNQJA45JJnvMeERV6AgBCSonrFHu6ZbhPtiFVykB8XyQSKxLgrKkPMJHvXL3/S92ng0/JpOTEGly8WWglTrxId3NhjxwGlBMxZcjI5yu9+yT9NAhKz7ssi+5goDAtj01cQQnLPJNEjDrqQZ5s4Epb1xFm9wYyJHtj59+HE7oWJ5NBBU6BOwk9jUqnROEVds5mOuj1EI2MDBTduAdluyzHGkuXYvhMsjrUXehq5xRHkZItHiHS6sauPs44sMSkVbu/R+BQyDyVphGY/9beGJ1y3kaohuMmIfx9D9IX69QxGvMDt5UaFUr+Ue3KQOy6M3alN377zVOrOZ8FWSQNvxpMQ39LUNRJJvaPh7fam6QUcczfrQh2vblvaT+CFhpIjU9MsIsD2VM6F8HpXEaaWUpJunZ2HMzSgCxT7//VYYDewTwiYpj9PB1+QuZWGmHyFPFl58zJFRegetV01uh/sJRXe5sG+EbIRTQTUjplBXk6INOq1Cp2MLOu1wvw14kE5795d8JrcksBF0ofXwj/DOFJ4s73OLBjzKwPWD0GOdNgQsquVprBO199DuN7PsjqqF1OidffPLFmrs/cG8jfxDdxOGxtUo+MgwIPLSEhU0aXwmbu3UldYZ1c+Fg/Mjpx1lMcDspiT90s5JbCHarNV4eSyfFPQeV6eMZfjqsmkKXQF7WkIlw+1XyZ0pcqtuQ7CqVlmLqDPAkblpF8fcdmDggyC/IEqtTggjGFioh/NKg9Rbp215kd6GMl8uYQJ7jK2VNS6mBVk3S4WhWiFEByyZS+AyKkIqd+nP/+Fi64KtFZZ6ELiZudvmfeiXavQ0Gf2R4pSh6o5Vy6XdT3/4t5xG0ERT8tKqIVRPPZf41IgSnociUzWa88h/BTWi8YG3rK8FBDvIQGQIa3w/LjhAKuEnsZQ7EdiWl3Xx5cHZIpWRE7zhibB62fOVy3242GGAKvBvk67EQj//TqxnVI1CfBWNNkE/4VLaReaUvFimGZs27zkAyJP7n36cerzPvj6BkZ5Rpb+T6FCeMI4Sv3e0jYm69nULKMpHB8ZbvyxeSZgJ2Eu4u1ZoB1PZqBdPRME8SoiSWeHJ/g2IlirPQ9ONrlFZ8NZW/2/rx26AxoIe9TGR3QhWDBj0ZaBPD7qwUL1RZOSLK4IpuVOLkEH1aRS8MJdw8h63G1F33Zie8U6DbKKqohLcONZFpMvZZNE+DjbsRWAUdDuNaNCXGpkO8HWZLwXo7jw3S29+uDRSAHj7J+ZxdLjbDcjr5PXwiAXw5qY1DPOWp8I0+Z3n//97mLXka4p/eNz2Rt5pTOU49OZc67dA0WT+WA+DKKnvVC8/nkvbpfUeNKV2zVRjz4Wk32/OCSnvuf9+8hPUxb4eOBpz9lhQaVLxg9Mm3Mq6oeVRbOLdosiX8JRC8tq+89K48icpABeq/FvS9Bt6ZOfx0Ju06TwHs/MgO+2oOVAgWI2JH4Y6RK48teVXci7RIp9nxo7j9FPQRjeThvd2ClDv/VphdDS2DKlRG5EilHce2RHRtvGKQWOXLN51bmYYOUQupRavTwPgsX5lNm4yMqh6G55qMjlLeF2c6v27uAy2jtK7voxvt9u1Ok8fIZAKiLU3AaJm11cdk4NlqJwjBHHQgOQ7g2C8zi0z0XeADQgZ0zZ1x+CVN/k2MXnt6us5HFbAPIIzWYt25nH23l4/7FqYkZAFbO/7yS5Up4kTdHFlFRaGRa14FJLI/47gErmYqytUEoFyUOK1TxNCbLXyCPkZtogNyhfUXz6BmJxfb0Jc5eg+suGscEOVvY62CZKKKGk/bQ1sLl6lg95NS6bdVOMK4q0Xh61IMg9/i82MfLxJYTqmOTtM7eUxvaB77WDkakBUMlHTbzFp3dRmpN1/TJnUtBsoqfuSOmOhym2H2ujYg370PM2LPoMXtpKR4saRT9Pt0aMLOzRKrXmnzHcoySNRVMi46KOeZO0q2oI9uGXVE8ckBcdNeGimx0+AuwtrqarWSjdrcQ3DFtK9JpcgL4u9WkadVU0oncp3WzqaljOs+xbzBGYZZ4vsusm9N/EUEhWn0xdHWmBHCVk7Jn8/7zPQ7pre6f+j8gyj9DK0xi23iyt+M9PQWl50V98X2HO2MUstNEnkYiSJkPfnRpd0sNkbQq1bWZfRWw8oIXkHUY+V+0qWf8i3NV7u9sCGpkT3nICMEwJUxxY9mt66/Ez46hO2uplnNZwlDMr+aNfjah/YGkKquprjXyNQExb2MXgKFcJHREtje+7+x/4vTpWkpL0JlxGskkDGxudrOzdUPylwXguXOubl3Amczqz1GYxQc4cMXZa4sJFmVxZnV5wp9JWks4ZCKYbUAAt2XLxinDPkQtgj9O1UDwMHhI6POgXkoa1PF08hdqRlXWGcbpuQHpRD62ZlWYdcbxvo9EtRW8L8LhZgZ18nv1kR7/SoBVWLpY+kD3B7sJWo/OvkVs9iplmddKMXw1DHJ0/haQ4eEawyGc3dTzv06C3L2gs5SO2Q8ga7NlvI6TKcSFPDE4usSI9T0OS8SVfm7DqtlHUaiIXf9DsJinLKigONQhZToU5pOSDdxplkqykPuB0nxOKMKFCOv7g6tdn91rSsGLUHITos+M4TiKhxiC7i3mPdHdyYK+bh1rwJEyZ2olYJ2VbXozgvQze9gqs9VS5a7pG9Esb5rUO5BmvJ3RgGBlrj4pqr68Z3jvx9FwS5QMcAsiDf+BGRwOMKPtdi573WJwCvjgQUgMSsKHugFjON93RdfJJj7DnAMTRrIE/U4dWWuQhj6g02AqsrxeetiBVyxAoEiKmn+j+otxcd/NqXv8qDTJDPadPTeTe1extHBC037luAxnhDOyR9aNWWTha8XArXEiNglv2LaiQOsl7p3w6g7qmQNBhSp/XJ+5NWsOPS1tgaSldvvlMlwIpsKU5AoPjSDAL2pjtPTP+JfRIlC2F21idJO23Du/xND36jo4/cFRXLgXNkWhsLYPJkMkEqAwFi1qiJIivtWoKzUF1aBG+XiO+C/3B1V6gXDfdQjHUyYscEbkD+fqNo5euL7jT1rxAb2/4L7bhwutnwguePpsDIJZYGmrAxbPeTo6SWaxxJMOnxp0IGT8UZtnlrYmodGDD/yOj9JczOfnVm+LE3xoQvz+8GOiW+GSqcDreaWER68tp6MKYMsJTGow9hnMR+PTeVneFGvcN1ApYY4RJxnt6EfgpL5US44l+fbyqTquqUqP/tVf3ktinkc6vSKVSC5VEvZGpR07gjCwsPdnxvJGjv9Xi1WX5rG/ayrLCfzhl+P8Izz4GWbLDhHoymu3Hl/Hz7RYPzQJ4x/TDj8P3UKskZTDRdSg6olQsuRlI6soVBoG2221P6Sw0x0gwwDLb6khEOEQ+3dKbrVql/D+uSNu1mHtIv3E2GfNj3io11Ti/CVYJrXIKY/K2S/6Rvp4dtjCQOCbyP7PsvNdJTCA+Yv/udsCiPzitOBIz6pFBdD6kbqVndk1PCNGhP2wtpApTjn4UzEokS5ae3r9XuNP6reTsrmL5Hnc9sJ5GBuB4CYkCQhONVuFYMX+6ebL/l2Avu5kimSAMfvoSlbCJ1Q/wEjzaFj9N6z40qxiQaoRUAF4Nbmr90wE2R2dT2NEcGy4QtXOwTiwGQ6mpz/NbZAmAq3jcxLvuB+T/etBa8tDn4dn6EalpRz80seS0hVniXu5DO68SlvZSyBOeIC9/j75xTZn1KD9TUnMXQIX5/ybfLxUfuCNzD1ctdmAXYdIAFUnx67/6sGKlHU0MXAw1y/Hhef0LK3Mx1pR17HZRkRfu9j8dz6Hxq9tBF/HhLoE1I+xpTBZkTiX8gG8CBjM86suR5ZiVy82eFFboIIC+iyUPRoivIwUPO5h2diPu9jidmZaZamvZF0u+80nUByTVWtgNxWEei8IQQiRfGSKaHpuKkSzVm1lvFf9XRbXy4s45GcpKpjYaSM+nRI1W1camzR5zYood13O7MqXkzavE86QOsWhGrhaAmjTqXOSi2FzNGbu8MxpII8JsH6D2DKWw+wcpiSJ7vQesjGxQffgq9+Q/JNBG4ykLRXlzyh1GzwUnyUlYveu228dG6jmtMHEOkkKq+VYqzbr3nnggbE8UqwkkG4d6IYywQ2rvhVonLEJSKqLsKYwqFFGN2cACOK9p9Od5sNKafB6HGgUVBeR9iNDsLHMwroEwiE1MDYxMmGuOPTobWxlKc68RBpNulfCWAAFBHXqlcD7fgBkD4OPylT25KznsfqxwAAcmrrU3kgsptIZut8jy9Y52T38ODdcVmq/e150Fu1vJAEkudrtenbqj0ADAIvjvHB09qQR9Z75svIuL/O6ISGwqv+S/g1Hvg5269fLFybUxXcVXJs07xAysVwBzY5Eebqy+DbmQTh2/WaCpNXgbZA6U/TWYtH7oubaIqgf6zspESQZfr17FA9WW/wD0jyoKYWRxC+LPgjA43qqf5inX1QcIUxIzVVsShcdudo3J4VCLIxz9jMebkjutEvECLBsMwnuFxi/Afw2zlh4Oc/LQ1tjMB81JhB9dt6shC3jeCLI2iWjFKXqxPV3zUVE+UdOJ4PiE2kBm8OXHS/P+likoK3qEsuHxVhfai2Tc5afT9IjWeyK7yFMJnP+MyIm9qSmIxjCt1nPaszEMVD701hLUd0Pt5S6ycPMjUtr9JyVq3O2D1B4y7O0Vb3r5dLtftC0bESbG5VA3IgTh7IVezIxzvUtjyKlTVoaGZ5TsEUoPeM8mgTifz0lBtshyQoQXVxn5ejyNHViBSSJcKErI5gpYu6YORJg+jvn+ZPV+aD+/SyF4/Gp1CQhXagsjyzlUBTiPb7IpU7VM+FWgcWrjQhUx7WFiMLu2AADx6DuqnfkN4I7t07AvPFJENN+4Cuam34K4kUInPsNY8hAP6x9vdEQ86l510XndVXguP23PPAnl9pD9SPFecOjrvhP+MGe/SDX++7YpezmzHOEea1kqzZyjSTEJZRHSjUgH/xvslx3SrEpFBgSgpV+ITzM4ZxmBLB016j9b+CQtoKkx8rw29toz/a+hwW50qNbx5iK76PBnCxl6lq/Fhbbtcdh399Xb9gE5iZlX6c7dTvyzDLURNLGCReBR0fKN9OpDdmvXSFASv/cfvbfOMJBsLCW7yINVOCyAxQ8pkPQQWNobsUUV8CQ9gDlfTnb6QyVps8BzqdwzS+mZtACLoy2hqd/1Vb4MRvS6Xj6zZ3qmvk7tuAMQc8DxUZ4ioBSitTsEeYeWd9ojyiVIILImyZPwpWr4V49Pa3rn7IGWBoTpZ9FGF5CFAPmt2xMzbmchIX6ap+LA6DP1L7nUOSwfD/PAjEWNvC8+hVchvG0FlHqkwz+oLbLGIpC1Z3txazIU1yOJwN7TwG7TtLI0H4Klv5G4NoE0WKM+GIKUJKUULJuP5uOG+2+Jo7C81pEZIz2d2IrgIpLvNZr9d75T366ZlXs4o/AwHcnpf4/AAAAHJTwgcGnfYwzg/KmRLGRhEk3Le+3tXn49zGKGKjmoFYKWWSe2i+iCah482YMt2LHsz+AuJyhAJAy+drDF9vUwnOVjE5UI+l7Pa1tWP1goWDFWDXk58YgeVR0mdyRFk2IpfELkZ4O41PM7Pli+ps7VMmRthQYIZobKc49reTAYc+0I6N2tYt2u6QcTpIA9RPZwRcifkI8gIGDhCyZoS/kF+WxtQhaZid/sjxyC2Bch8shpuPiFCxcE5kg/IZxJRD5IftiUBa825HtGSKOik9W34MZmHBegaxmVwe2EQCgo1UntwOL/UaZACxHsVhrFLcUbU7EObWxTnJoFXCZK92JZ+L5OOHYT8BZzjBNv2m97z0I+JK/DJeJSkdcKnGzj0wRIl7g72vW/eTGwS+Rtn9Ny1hARp7w7otkBGIiQAAAAA" alt="Portrait of Sepehr Masoudizad" width="320" height="320">
+            </div>
+            <div class="system-map" aria-hidden="true">
+              <svg class="connector-layer" viewBox="0 0 760 360" preserveAspectRatio="none">
+                <path d="M98 72H206" />
+                <path d="M98 128H206" />
+                <path d="M98 184H206" />
+                <path d="M98 240H206" />
+                <path d="M296 156H390" />
+                <path d="M492 156H590" />
+                <path d="M642 112H716" />
+                <path d="M642 198H716" />
+                <path d="M612 230v52H390v-82" class="dashed" />
+                <path d="M430 88H590v36" class="dashed" />
+              </svg>
+              <div class="node source node-a"><svg><use href="#icon-doc"></use></svg><span>Documents</span></div>
+              <div class="node source node-b"><svg><use href="#icon-link"></use></svg><span>Web Pages</span></div>
+              <div class="node source node-c"><svg><use href="#icon-database"></use></svg><span>Databases</span></div>
+              <div class="node source node-d"><svg><use href="#icon-code"></use></svg><span>APIs</span></div>
+              <div class="node process node-e"><svg><use href="#icon-doc"></use></svg><span>Ingestion &amp; Parsing</span></div>
+              <div class="node process node-f"><svg><use href="#icon-brain"></use></svg><span>Embedding Model</span></div>
+              <div class="node process node-g"><svg><use href="#icon-database"></use></svg><span>Vector Database</span></div>
+              <div class="node accent node-h"><svg><use href="#icon-link"></use></svg><span>Semantic Search</span></div>
+              <div class="node accent node-i"><svg><use href="#icon-brain"></use></svg><span>LLM Answering</span></div>
+              <div class="map-note note-left">Observability</div>
+              <div class="map-note note-right">Evaluation</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-border" id="projects" aria-labelledby="projects-title">
+        <div class="shell">
+          <div class="section-head inline-head">
+            <h2 id="projects-title">Selected Projects</h2>
+            <div class="filter-bar" aria-label="Project filters">
+              <button class="filter-button is-active" type="button" data-filter="all">All</button>
+              <button class="filter-button" type="button" data-filter="rag">LLM / RAG</button>
+              <button class="filter-button" type="button" data-filter="vision">Computer Vision</button>
+              <button class="filter-button" type="button" data-filter="data">Data / Analytics</button>
+              <button class="filter-button" type="button" data-filter="product">Product</button>
+            </div>
+          </div>
+
+          <div class="project-grid" data-project-grid>
+            <article class="project-card" data-tags="rag product">
+              <div class="project-icon burgundy"><svg aria-hidden="true"><use href="#icon-mail"></use></svg></div>
+              <h3>WISE</h3>
+              <p>
+                Web platform that turns a business website into a custom AI chatbot trained on its own content,
+                with a simple trial, plan selection, and purchase flow.
+              </p>
+              <div class="project-meta">
+                <span>Platform</span>
+                <a href="https://wisebots.org">wisebots.org <svg aria-hidden="true"><use href="#icon-arrow"></use></svg></a>
+              </div>
+            </article>
+
+            <article class="project-card" data-tags="rag data">
+              <div class="project-icon teal"><svg aria-hidden="true"><use href="#icon-doc"></use></svg></div>
+              <h3>Intelligent Complex Documents RAG-based Chatbot</h3>
+              <p>
+                Contextual RAG chatbot for aviation technical documentation, designed to answer questions with
+                accurate, domain-grounded responses.
+              </p>
+              <div class="project-meta">
+                <span>For: FlySmart</span>
+                <span>LLM / RAG</span>
+              </div>
+            </article>
+
+            <article class="project-card" data-tags="rag product">
+              <div class="project-icon outline"><svg aria-hidden="true"><use href="#icon-doc"></use></svg></div>
+              <h3>Yazd University Chatbot</h3>
+              <p>
+                Extracted and structured the full content of Yazd University's website into a RAG architecture
+                for accurate student and visitor question answering.
+              </p>
+              <div class="project-meta">
+                <span>Self-Employed</span>
+                <span>2024</span>
+              </div>
+            </article>
+
+            <article class="project-card" data-tags="vision data">
+              <div class="project-icon teal"><svg aria-hidden="true"><use href="#icon-chart"></use></svg></div>
+              <h3>Live Football Opportunity Predictor</h3>
+              <p>
+                Deep learning detector for football opportunities, integrating video and audio signals to support
+                sharper match analysis.
+              </p>
+              <div class="project-meta">
+                <span>Computer Vision</span>
+                <span>2025</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section two-column-band" aria-label="Work experience and core capabilities">
+        <div class="shell work-skill-grid">
+          <div id="work" class="work-panel">
+            <div class="section-head compact">
+              <h2>Work Experience</h2>
+            </div>
+            <div class="timeline" aria-label="Work timeline">
+              <article class="timeline-item">
+                <time datetime="2022-01">January 2022 - Present</time>
+                <h3>AI Scientist</h3>
+                <strong>Karlancer</strong>
+                <p>
+                  Top-performing freelancer delivering AI projects across deep learning, time series forecasting,
+                  water consumption analysis, and computer vision for welded-pipe gap detection.
+                </p>
+              </article>
+              <article class="timeline-item">
+                <time datetime="2023-01">January 2023 - April 2023</time>
+                <h3>AI Engineer</h3>
+                <strong>Fawan</strong>
+                <p>
+                  Built a tile similarity detector with an Inception-based model, automated Git documentation,
+                  and generated executable SQL from natural language prompts.
+                </p>
+              </article>
+              <article class="timeline-item">
+                <time datetime="2024-01">January 2024 - April 2024</time>
+                <h3>AI Engineer</h3>
+                <strong>Paliz</strong>
+                <p>
+                  Developed mobile-image anomaly detection, a C# auto web form generator, and a LangGraph chatbot
+                  for Bank Sepah complaint management.
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <div id="skills" class="skills-panel">
+            <div class="section-head compact">
+              <h2>Core Capabilities</h2>
+            </div>
+            <div class="capability-grid" data-skill-list>
+              <div class="capability" style="--level: 9">
+                <svg aria-hidden="true"><use href="#icon-brain"></use></svg>
+                <span>Machine Learning</span>
+                <i aria-label="High proficiency"></i>
+              </div>
+              <div class="capability" style="--level: 9">
+                <svg aria-hidden="true"><use href="#icon-brain"></use></svg>
+                <span>Deep Learning</span>
+                <i aria-label="High proficiency"></i>
+              </div>
+              <div class="capability" style="--level: 9">
+                <svg aria-hidden="true"><use href="#icon-mail"></use></svg>
+                <span>Natural Language Processing</span>
+                <i aria-label="High proficiency"></i>
+              </div>
+              <div class="capability" style="--level: 8">
+                <svg aria-hidden="true"><use href="#icon-chart"></use></svg>
+                <span>Computer Vision</span>
+                <i aria-label="Strong proficiency"></i>
+              </div>
+              <div class="capability" style="--level: 8">
+                <svg aria-hidden="true"><use href="#icon-chart"></use></svg>
+                <span>Data Analysis</span>
+                <i aria-label="Strong proficiency"></i>
+              </div>
+              <div class="capability" style="--level: 8">
+                <svg aria-hidden="true"><use href="#icon-code"></use></svg>
+                <span>Algorithms</span>
+                <i aria-label="Strong proficiency"></i>
+              </div>
+              <div class="capability" style="--level: 10">
+                <svg aria-hidden="true"><use href="#icon-code"></use></svg>
+                <span>Python Programming</span>
+                <i aria-label="Expert proficiency"></i>
+              </div>
+              <div class="capability" style="--level: 8">
+                <svg aria-hidden="true"><use href="#icon-code"></use></svg>
+                <span>TensorFlow</span>
+                <i aria-label="Strong proficiency"></i>
+              </div>
+              <div class="capability" style="--level: 7">
+                <svg aria-hidden="true"><use href="#icon-chart"></use></svg>
+                <span>Statistical Modeling</span>
+                <i aria-label="Strong proficiency"></i>
+              </div>
+              <div class="capability" style="--level: 8">
+                <svg aria-hidden="true"><use href="#icon-code"></use></svg>
+                <span>PyTorch</span>
+                <i aria-label="Strong proficiency"></i>
+              </div>
+              <div class="capability" style="--level: 9">
+                <svg aria-hidden="true"><use href="#icon-mail"></use></svg>
+                <span>Chatbot Design</span>
+                <i aria-label="High proficiency"></i>
+              </div>
+              <div class="capability" style="--level: 10">
+                <svg aria-hidden="true"><use href="#icon-database"></use></svg>
+                <span>RAG</span>
+                <i aria-label="Expert proficiency"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-border" id="credentials" aria-labelledby="credentials-title">
+        <div class="shell">
+          <div class="section-head">
+            <h2 id="credentials-title">Certificates</h2>
+          </div>
+          <div class="credential-grid">
+            <article class="credential-card">
+              <span>Quera</span>
+              <h3>Advanced Python Programming And Object-Oriented Thinking</h3>
+              <p>2023</p>
+            </article>
+            <article class="credential-card">
+              <span>Coursera</span>
+              <h3>Supervised Machine Learning: Regression and Classification</h3>
+              <p>2024</p>
+            </article>
+            <article class="credential-card">
+              <span>Quera</span>
+              <h3>Professional Project-Oriented Course In Machine Learning With Python</h3>
+              <p>2024</p>
+            </article>
+            <article class="credential-card">
+              <span>Quera</span>
+              <h3>Professional Project-Oriented Course In LLM Applications Development</h3>
+              <p>2025</p>
+            </article>
+            <article class="credential-card">
+              <span>Coursera: UC San Diego</span>
+              <h3>Algorithmic Toolbox</h3>
+              <p>May 2026</p>
+            </article>
+            <article class="credential-card">
+              <span>Coursera: DeepLearning.AI</span>
+              <h3>PyTorch: Fundamentals</h3>
+              <p>May 2026</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="shell contact-grid">
+          <div class="contact-panel">
+            <h2 id="contact-title">Let's build something impactful.</h2>
+            <p>
+              I am open to AI roles, collaborations, and challenging problems in LLMs, RAG,
+              computer vision, and applied machine learning.
+            </p>
+            <ul>
+              <li>
+                <svg aria-hidden="true"><use href="#icon-mail"></use></svg>
+                <a href="mailto:masoudizadsepehr@gmail.com">masoudizadsepehr@gmail.com</a>
+                <button class="icon-button" type="button" data-copy="masoudizadsepehr@gmail.com" aria-label="Copy email address">
+                  <svg aria-hidden="true"><use href="#icon-copy"></use></svg>
+                </button>
+              </li>
+              <li>
+                <svg aria-hidden="true"><use href="#icon-pin"></use></svg>
+                <span>Yazd, Iran</span>
+              </li>
+              <li>
+                <svg aria-hidden="true"><use href="#icon-link"></use></svg>
+                <a href="https://linkedin.com/in/sepehr-masoudizad">linkedin.com/in/sepehr-masoudizad</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="source-panel" aria-label="Source and profiles">
+            <div class="static-mark">
+              <svg aria-hidden="true"><use href="#icon-code"></use></svg>
+              <p>Static HTML, CSS, and JavaScript ready for GitHub Pages.</p>
+            </div>
+            <div class="source-actions">
+              <a class="button button-secondary" href="https://github.com/masoudizadsepehr">
+                <svg aria-hidden="true"><use href="#icon-github"></use></svg>
+                GitHub Profile
+              </a>
+              <a class="button button-secondary" href="https://wisebots.org">
+                <svg aria-hidden="true"><use href="#icon-link"></use></svg>
+                wisebots.org
+              </a>
+              <a class="button button-secondary" href="https://github.com/masoudizadsepehr/sepehrmasoudizad.github.io">
+                <svg aria-hidden="true"><use href="#icon-code"></use></svg>
+                Source Repo
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell">
+        <p>Sepehr Masoudizad</p>
+        <a href="#home">Back to top</a>
+      </div>
+    </footer>
+  </body>
+</html>
