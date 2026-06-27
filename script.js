@@ -2,6 +2,7 @@ const filterButtons = [...document.querySelectorAll("[data-filter]")];
 const projectCards = [...document.querySelectorAll("[data-tags]")];
 const copyButtons = [...document.querySelectorAll("[data-copy]")];
 const navLinks = [...document.querySelectorAll(".site-nav a")];
+const header = document.querySelector("[data-header]");
 const sections = navLinks
   .map((link) => document.querySelector(link.getAttribute("href")))
   .filter(Boolean);
@@ -37,24 +38,83 @@ copyButtons.forEach((button) => {
   });
 });
 
-const navObserver = new IntersectionObserver(
-  (entries) => {
-    const visible = entries
-      .filter((entry) => entry.isIntersecting)
-      .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
+const headerOffset = () => (header?.offsetHeight || 0) + 18;
 
-    if (!visible) {
-      return;
+const setActiveNav = (id) => {
+  navLinks.forEach((link) => {
+    const isActive = link.getAttribute("href") === `#${id}`;
+    link.classList.toggle("is-active", isActive);
+    if (isActive) {
+      link.setAttribute("aria-current", "page");
+    } else {
+      link.removeAttribute("aria-current");
     }
+  });
+};
 
-    navLinks.forEach((link) => {
-      link.classList.toggle("is-active", link.getAttribute("href") === `#${visible.target.id}`);
+const scrollToTarget = (target) => {
+  const top = Math.max(0, target.offsetTop - headerOffset());
+  const scrollRoot = document.scrollingElement || document.documentElement;
+
+  scrollRoot.scrollTop = top;
+  document.documentElement.scrollTop = top;
+  document.body.scrollTop = top;
+};
+
+document
+  .querySelectorAll('.brand[href^="#"], .site-nav a[href^="#"], .hero-actions a[href^="#"], .site-footer a[href^="#"]')
+  .forEach((anchor) => {
+    anchor.addEventListener("click", (event) => {
+      const target = document.querySelector(anchor.getAttribute("href"));
+
+      if (!target) {
+        return;
+      }
+
+      event.preventDefault();
+      scrollToTarget(target);
+      setActiveNav(target.id);
+      history.pushState(null, "", `#${target.id}`);
     });
-  },
-  {
-    rootMargin: "-25% 0px -62% 0px",
-    threshold: [0.08, 0.2, 0.4],
-  }
-);
+  });
 
-sections.forEach((section) => navObserver.observe(section));
+const scrollToHashTarget = () => {
+  if (!window.location.hash) {
+    return;
+  }
+
+  const target = document.querySelector(window.location.hash);
+
+  if (target) {
+    scrollToTarget(target);
+    setActiveNav(target.id);
+  }
+};
+
+let navTicking = false;
+
+const updateActiveFromScroll = () => {
+  const offset = headerOffset();
+  const current = sections.reduce((active, section) => {
+    return section.getBoundingClientRect().top <= offset ? section : active;
+  }, null);
+
+  if (current) {
+    setActiveNav(current.id);
+  } else {
+    setActiveNav(null);
+  }
+
+  navTicking = false;
+};
+
+window.addEventListener("scroll", () => {
+  if (!navTicking) {
+    window.requestAnimationFrame(updateActiveFromScroll);
+    navTicking = true;
+  }
+});
+
+updateActiveFromScroll();
+window.addEventListener("hashchange", scrollToHashTarget);
+window.addEventListener("load", () => window.requestAnimationFrame(scrollToHashTarget));
